@@ -68,32 +68,62 @@ const faqs = [
   {
     question: "What is RAYNTA?",
     answer:
-      "RAYNTA is a complete single-vendor e-commerce software solution that allows you to launch and manage your own online store.",
+      "RAYNTA is a complete single-vendor e-commerce software solution that allows you to launch and manage your own online store, with control over your products, orders, payments, customers, and store operations.",
   },
   {
-    question: "Is this a monthly subscription?",
+    question: "What licenses are available?",
     answer:
-      "The Single-Vendor product is planned as a one-time purchase with perpetual use of the version you purchase. Optional future services or products may be offered separately.",
+      "RAYNTA offers three licenses. Starter ($299) is for individuals and businesses operating one store. Business ($499) provides one store with 12 months of technical support, feature updates, and security patches. Developer / Agency ($899) allows developers and agencies to deploy and customize multiple stores for different clients, with 12 months of technical support, feature updates, and security patches.",
   },
   {
-    question: "Do I need to pay for hosting and other services?",
+    question: "Is RAYNTA a monthly subscription?",
     answer:
-      "Yes. You deploy RAYNTA using your own hosting, database, email, image storage, and payment provider accounts. Charges from those services are separate from the software purchase.",
+      "No. Each license is a one-time purchase that gives you perpetual use of the version you purchase. There is no recurring RAYNTA software subscription for that version. Hosting and third-party services are separate.",
+  },
+  {
+    question: "Can I use RAYNTA indefinitely?",
+    answer:
+      "Yes. Your purchased version can be used indefinitely, subject to the applicable license terms. Updates and support have separate entitlement periods, but you do not lose the right to use the software when those periods expire.",
+  },
+  {
+    question: "What happens when my update entitlement expires?",
+    answer:
+      "Your store continues running on the version you have. You retain permanent rights to use feature updates and security patches released during your entitlement period. Access to newly released feature updates and security patches after that period is not included.",
+  },
+  {
+    question: "Do all licenses include security patches?",
+    answer:
+      "Yes. All three licenses include 12 months of security patches. You can permanently retain and use patches released during your entitlement period. Newly released patches after the entitlement expires are not automatically included.",
+  },
+  {
+    question: "Can I upgrade from Starter to Business?",
+    answer:
+      "You can contact RAYNTA to enquire about upgrading your license. Upgrade availability, eligibility, and pricing will be subject to the applicable upgrade terms.",
+  },
+  {
+    question: "Can developers build stores for multiple clients?",
+    answer:
+      "Yes. The Developer / Agency License allows you to deploy RAYNTA-powered stores for multiple clients, customize the software for individual projects, charge clients for your development and deployment services, and transfer completed stores to those clients.",
   },
   {
     question: "Can I customize my store?",
     answer:
-      "You can modify the software for your own store and hire a developer to help customize or maintain it, subject to the applicable license terms.",
+      "Starter and Business license holders can modify the software for their own store. Developer / Agency license holders can customize the software for individual client projects, subject to the applicable license terms.",
+  },
+  {
+    question: "What does technical support cover?",
+    answer:
+      "Technical support covers installation guidance, initial deployment, general configuration, and reproducible software defects. Starter includes 30 days of initial support, while Business and Developer / Agency include 12 months. Custom development, ongoing maintenance, and customer hosting administration are not included.",
   },
   {
     question: "Does RAYNTA include documentation?",
     answer:
-      "Yes. Detailed documentation will guide you through deployment, setup, store management, products, orders, payments, and customer features.",
+      "Yes. Documentation guides you through installation, deployment, configuration, store management, products, orders, payments, and customer features.",
   },
   {
-    question: "Does the purchase include technical support?",
+    question: "Do I need to pay for hosting and other services?",
     answer:
-      "The product is planned to include 30 days of initial technical support covering installation guidance, initial configuration, and reproducible software defects, subject to the final support policy.",
+      "Yes. You deploy RAYNTA using your own hosting, database, email, image storage, and payment provider accounts. Charges from these third-party services are separate from the RAYNTA software purchase.",
   },
 ];
 
@@ -646,33 +676,230 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* Pricing placeholder */}
-      <section id="pricing" className="px-6 py-24">
-        <div className="mx-auto max-w-4xl text-center">
-          <span className="text-sm font-bold uppercase tracking-widest text-indigo-600">
-            Own Your Store Platform
-          </span>
-          <h2 className="mt-4 text-4xl font-black tracking-tight md:text-5xl">
-            A one-time software purchase
-          </h2>
-          <p className="mt-6 text-lg leading-8 text-slate-600">
-            Purchase RAYNTA and use your licensed version indefinitely. Deploy
-            it on your own infrastructure and build your online business on your
-            own terms.
-          </p>
+      {/* Pricing & Licensing */}
+      {/* Pricing & Licensing */}
+      <section id="pricing" className="bg-white px-6 py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="mx-auto max-w-3xl text-center">
+            <span className="text-sm font-bold uppercase tracking-widest text-indigo-600">
+              Pricing & Licensing
+            </span>
 
-          <div className="mt-10 rounded-3xl border border-slate-200 p-10 shadow-xl">
-            <div className="text-2xl font-black">RAYNTA Single-Vendor</div>
-            <p className="mt-4 text-slate-600">
-              Complete e-commerce software for your own online store.
-            </p>
-            <div className="mt-8 text-4xl font-black text-indigo-600">
-              Pricing Coming Soon
-            </div>
-            <p className="mt-4 text-sm text-slate-500">
-              Hosting and third-party service charges are separate.
+            <h2 className="mt-4 text-4xl font-black tracking-tight md:text-5xl">
+              Own your e-commerce platform
+            </h2>
+
+            <p className="mt-6 text-lg leading-8 text-slate-600">
+              Choose the license that fits your needs. Make a one-time purchase,
+              own your licensed version indefinitely, and run it on your own
+              infrastructure without a recurring RAYNTA software subscription.
             </p>
           </div>
+
+          <div className="mt-16 grid gap-8 lg:grid-cols-3">
+            {/* Starter License */}
+            <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition hover:shadow-xl">
+              <span className="inline-flex rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700">
+                For Individuals & Businesses
+              </span>
+
+              <h3 className="mt-6 text-2xl font-black">Starter</h3>
+
+              <p className="mt-3 leading-7 text-slate-600">
+                Everything you need to launch and operate your own online store.
+              </p>
+
+              <div className="mt-8">
+                <span className="text-5xl font-black tracking-tight">$299</span>
+                <span className="ml-2 text-slate-500">one-time</span>
+              </div>
+
+              <div className="my-8 border-t border-slate-200" />
+
+              <ul className="space-y-4 text-sm leading-6 text-slate-700">
+                {[
+                  "Complete RAYNTA Single-Vendor software",
+                  "One online store for your own business",
+                  "Perpetual use of the purchased version",
+                  "Modify the software for your own store",
+                  "Deploy on your own hosting infrastructure",
+                  "30 days of initial technical support",
+                  "12 months of security patches",
+                  "Installation and deployment documentation",
+                ].map((item) => (
+                  <li key={item} className="flex gap-3">
+                    <span className="font-bold text-indigo-600">✓</span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-8 rounded-xl bg-slate-50 p-4 text-sm leading-6 text-slate-600">
+                Feature updates are not included. Security patches released
+                during your 12-month entitlement remain yours to use.
+              </div>
+
+              <a
+                href="#faq"
+                className="mt-8 block rounded-xl border border-indigo-600 px-6 py-4 text-center font-semibold text-indigo-600 transition hover:bg-indigo-50"
+              >
+                Get Starter License
+              </a>
+            </div>
+
+            {/* Business License */}
+            <div className="relative rounded-3xl border-2 border-indigo-600 bg-slate-950 p-8 text-white shadow-xl">
+              <div className="absolute right-6 top-6 rounded-full bg-indigo-600 px-4 py-2 text-xs font-bold uppercase tracking-wide">
+                Recommended
+              </div>
+
+              <span className="inline-flex rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-indigo-300">
+                For Growing Businesses
+              </span>
+
+              <h3 className="mt-6 text-2xl font-black">Business</h3>
+
+              <p className="mt-3 leading-7 text-slate-300">
+                More support and continued improvements for businesses building
+                their online presence.
+              </p>
+
+              <div className="mt-8">
+                <span className="text-5xl font-black tracking-tight">$499</span>
+                <span className="ml-2 text-slate-400">one-time</span>
+              </div>
+
+              <div className="my-8 border-t border-white/10" />
+
+              <ul className="space-y-4 text-sm leading-6 text-slate-200">
+                {[
+                  "Complete RAYNTA Single-Vendor software",
+                  "One online store for your own business",
+                  "Perpetual use of the purchased version",
+                  "Modify the software for your own store",
+                  "Deploy on your own hosting infrastructure",
+                  "12 months of technical support",
+                  "12 months of feature updates",
+                  "12 months of security patches",
+                  "Installation and deployment documentation",
+                ].map((item) => (
+                  <li key={item} className="flex gap-3">
+                    <span className="font-bold text-indigo-400">✓</span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-8 rounded-xl bg-white/10 p-4 text-sm leading-6 text-slate-300">
+                Feature updates and security patches received during your
+                entitlement remain yours to use permanently.
+              </div>
+
+              <a
+                href="#faq"
+                className="mt-8 block rounded-xl bg-indigo-600 px-6 py-4 text-center font-semibold text-white transition hover:bg-indigo-500"
+              >
+                Get Business License
+              </a>
+            </div>
+
+            {/* Developer / Agency License */}
+            <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm transition hover:shadow-xl">
+              <span className="inline-flex rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700">
+                For Developers & Agencies
+              </span>
+
+              <h3 className="mt-6 text-2xl font-black">Developer / Agency</h3>
+
+              <p className="mt-3 leading-7 text-slate-600">
+                Build, customize, and deploy RAYNTA-powered online stores for
+                multiple clients as part of your professional services.
+              </p>
+
+              <div className="mt-8">
+                <span className="text-5xl font-black tracking-tight">$899</span>
+                <span className="ml-2 text-slate-500">one-time</span>
+              </div>
+
+              <div className="my-8 border-t border-slate-200" />
+
+              <ul className="space-y-4 text-sm leading-6 text-slate-700">
+                {[
+                  "Complete RAYNTA Single-Vendor software",
+                  "Deploy stores for multiple clients",
+                  "Customize software for individual projects",
+                  "Charge clients for development and deployment",
+                  "Transfer completed stores to your clients",
+                  "Perpetual use of the purchased version",
+                  "12 months of technical support",
+                  "12 months of feature updates",
+                  "12 months of security patches",
+                  "Installation and deployment documentation",
+                ].map((item) => (
+                  <li key={item} className="flex gap-3">
+                    <span className="font-bold text-indigo-600">✓</span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-8 rounded-xl bg-slate-50 p-4 text-sm leading-6 text-slate-600">
+                Feature updates and security patches received during your
+                entitlement remain yours to use permanently.
+              </div>
+
+              <a
+                href="#faq"
+                className="mt-8 block rounded-xl border border-indigo-600 px-6 py-4 text-center font-semibold text-indigo-600 transition hover:bg-indigo-50"
+              >
+                Get Developer / Agency License
+              </a>
+            </div>
+          </div>
+
+          <div className="mx-auto mt-12 max-w-5xl rounded-2xl border border-slate-200 bg-slate-50 p-8">
+            <h3 className="text-center text-lg font-bold">
+              Included with Every License
+            </h3>
+
+            <div className="mt-6 grid gap-6 text-sm leading-6 text-slate-600 sm:grid-cols-3">
+              <div>
+                <p className="font-bold text-slate-900">One-Time Purchase</p>
+                <p className="mt-2">
+                  No recurring RAYNTA software subscription for your purchased
+                  version.
+                </p>
+              </div>
+
+              <div>
+                <p className="font-bold text-slate-900">Security Protection</p>
+                <p className="mt-2">
+                  12 months of security patches, with permanent use of patches
+                  released during your entitlement.
+                </p>
+              </div>
+
+              <div>
+                <p className="font-bold text-slate-900">Your Infrastructure</p>
+                <p className="mt-2">
+                  Hosting, database, email, image storage, and payment provider
+                  costs are separate.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <p className="mx-auto mt-8 max-w-5xl text-center text-xs leading-6 text-slate-500">
+            Support and update entitlements begin following successful receipt
+            of the software. Feature updates are included only with Business and
+            Developer / Agency licenses. Security patches are provided during
+            the applicable 12-month entitlement period. Customers retain
+            permanent rights to use versions, feature updates, and security
+            patches received during their entitlement. Additional support,
+            customization, maintenance, and third-party compatibility are not
+            guaranteed. Final usage rights and restrictions are governed by the
+            applicable RAYNTA license terms.
+          </p>
         </div>
       </section>
       {/* FAQ */}
@@ -711,9 +938,17 @@ export default function Home() {
       <footer className="bg-slate-950 px-6 py-12 text-slate-400">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 md:flex-row">
           <div>
-            <div className="text-2xl font-black text-white">
-              RAYNTA<span className="text-indigo-400">.</span>
-            </div>
+            <a
+              href="https://raynta.com"
+              className="inline-block"
+              aria-label="RAYNTA home"
+            >
+              <img
+                src="/images/raynta-logo.png"
+                alt="RAYNTA - Shop Smart. Live Better."
+                className="h-auto w-64 max-w-full object-contain"
+              />
+            </a>
             <p className="mt-3 max-w-md text-sm leading-6">
               A complete e-commerce software foundation for your online
               business.
@@ -724,9 +959,19 @@ export default function Home() {
             <a href="https://raynta.com" className="hover:text-white">
               RAYNTA
             </a>
+
+            <a href="#pricing" className="hover:text-white">
+              Pricing & Licensing
+            </a>
+
+            <a href="#faq" className="hover:text-white">
+              FAQ
+            </a>
+
             <a href="https://doc.raynta.com" className="hover:text-white">
               Documentation
             </a>
+
             <a
               href="https://raynta-staging.vercel.app"
               className="hover:text-white"
