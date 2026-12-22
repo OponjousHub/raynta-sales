@@ -157,7 +157,7 @@ export default function Home() {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://raynta-staging.vercel.app"
+              href="https://raynta-single-vendor-pi.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-lg border border-indigo-600 px-5 py-3 text-sm font-semibold text-indigo-600 transition hover:bg-indigo-50"
@@ -208,7 +208,7 @@ export default function Home() {
               </a>
 
               <a
-                href="https://raynta-staging.vercel.app"
+                href="https://raynta-single-vendor-pi.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-xl border border-white/20 px-7 py-4 font-semibold text-white transition hover:bg-white/10"
@@ -419,7 +419,7 @@ export default function Home() {
 
             <div className="mt-12 text-center">
               <a
-                href="https://raynta-staging.vercel.app"
+                href="https://raynta-single-vendor-pi.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block rounded-xl bg-indigo-600 px-7 py-4 font-semibold text-white transition hover:bg-indigo-700"
@@ -430,7 +430,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      ```tsx
       {/* Easy Setup */}
       <section id="setup" className="bg-white px-6 py-24">
         <div className="mx-auto max-w-7xl">
@@ -533,7 +532,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-      ```
       {/* Security & Customer Protection */}
       <section id="security" className="bg-white px-6 py-24">
         <div className="mx-auto max-w-7xl">
@@ -973,7 +971,7 @@ export default function Home() {
             </a>
 
             <a
-              href="https://raynta-staging.vercel.app"
+              href="https://raynta-single-vendor-pi.vercel.app/"
               className="hover:text-white"
             >
               Live Demo
